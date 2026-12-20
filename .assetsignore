@@ -1,5 +1,6 @@
 .git
 .assetsignore
 README.md
+versions.md
 wrangler.jsonc
 worker.js
