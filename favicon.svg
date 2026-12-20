@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="bgGrad" cx="35%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#1A1E2B" />
+      <stop offset="55%" stop-color="#0C0E14" />
+      <stop offset="100%" stop-color="#07080B" />
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0D9AA" />
+      <stop offset="50%" stop-color="#C9A96E" />
+      <stop offset="100%" stop-color="#98763D" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="2" />
+  <rect x="6.5" y="6.5" width="51" height="51" rx="10" fill="none" stroke="url(#goldGrad)" stroke-opacity="0.32" stroke-width="1" />
+  <path d="M24 14.5 L32 12 L40 14.5" fill="none" stroke="url(#goldGrad)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <text x="32" y="40.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="600" letter-spacing="1.2" fill="url(#goldGrad)">LVC</text>
+  <line x1="21" y1="48" x2="43" y2="48" stroke="url(#goldGrad)" stroke-width="1.2" stroke-linecap="round" opacity="0.65" />
+</svg>
